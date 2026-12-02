@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T06:15:00Z",
+ "generated": "2026-12-02T06:15:00Z",
  "source": "Notion: REPE Network Tracker / Target List, plus live Gmail threads",
  "notion": "https://app.notion.com/p/362d6d959544819daeaad7f3f094b213",
  "people": [
@@ -1085,6 +1085,18 @@
    "sent": null,
    "followup": null,
    "alum": false
+  },
+  {
+   "name": "Charles Knight",
+   "firm": "Al Duwaliya",
+   "role": "Senior Asset Manager (MRICS)",
+   "seniority": "Senior",
+   "status": "Call booked",
+   "priority": "Medium",
+   "sent": "2026-11-27",
+   "followup": "2026-12-04",
+   "alum": false,
+   "note": "Offered coffee Fri 4 Dec 11:00 on 1 Dec. Confirm time and place."
   }
  ]
 }

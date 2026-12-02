@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:15:00Z",
+ "generated": "2026-12-02T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -11,11 +11,20 @@
  ],
  "urgent": [
   {
+   "id": "u-knight-coffee",
+   "title": "Confirm coffee with Charles Knight, Fri 4 Dec 11:00",
+   "detail": "Charles Knight (Senior Asset Manager, Al Duwaliya, 109 Baker Street) offered Friday 4 Dec at 11am. Reply to confirm the time and place, and prep two questions on asset management.",
+   "area": "network",
+   "due": "2026-12-02",
+   "priority": "high",
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#search/from%3AC.Knight%40alduwaliya.com"
+  },
+  {
    "id": "u-tristan-apply",
-   "title": "Tristan Capital: confirm your 2027 Analyst application is in",
-   "detail": "The application opened 25 Nov and I cannot see a confirmation email in Gmail. If you have not submitted, do it today. Cadelie Seho suggested Lili and Hugo for CV advice.",
+   "title": "Tristan Capital: submit the 2027 Analyst application",
+   "detail": "Lili Quinson replied on 1 Dec with no extra process details and said she'd checked with HR. I still can't see a submission confirmation in Gmail, so confirm it is in.",
    "area": "apps",
-   "due": "2026-12-01",
+   "due": "2026-12-03",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   },
@@ -24,17 +33,17 @@
    "title": "EQT is a no: line up your next applications",
    "detail": "SEO London confirmed on 23 Nov that EQT did not progress your application, so the 26 Nov Superday is off. Jay Odedra is out of office, so wait for his reply before asking for feedback. Use the freed days on the HDWE reply and fresh REPE applications. Check the SEO tracker for other open RE roles.",
    "area": "apps",
-   "due": "2026-12-04",
+   "due": "2026-12-05",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882662330049587351"
   },
   {
    "id": "u-parttime",
-   "title": "Part-time role outreach: read HDWE's reply, Portman is a no",
-   "detail": "Howard de Walden sent you a letter on opportunities (PDF, 19 Nov) and you still haven't replied. Read it and answer Florence Saxer today. Portman said no vacancies. Greykite sent an auto-reply only.",
+   "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
+   "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
    "area": "apps",
-   "due": "2026-12-03",
-   "priority": "high",
+   "due": "2026-12-04",
+   "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
   },
   {
@@ -42,7 +51,7 @@
    "title": "Moelis: verify your email to continue your application",
    "detail": "The verification email from your Moelis careers account (16 Nov) is still waiting. Verify it, then check the role and the closing date before you start the form.",
    "area": "apps",
-   "due": "2026-12-05",
+   "due": "2026-12-06",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882054965842585809"
   },
@@ -51,27 +60,12 @@
    "title": "Line up a speaker or sponsor for your first club event",
    "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
    "area": "club",
-   "due": "2026-12-04",
-   "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
-  },
-  {
-   "id": "u-aic-club",
-   "title": "Promote LSE AIC 2027 to club members (code BARE)",
-   "detail": "The AIC team confirmed a society partnership: 1 guaranteed paid spot per 40 sign-ups with code BARE. Conference is 8-9 Feb 2027 at the Sheraton Grand, Park Lane. Plan the post and a members email, and note it for the handover to your incoming president.",
-   "area": "club",
    "due": "2026-12-05",
    "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1881939954532190936"
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-01T12:00:00",
-   "title": "Reservation at Aviary",
-   "where": "Aviary, London",
-   "area": "life"
-  },
   {
    "date": "2026-12-03T18:00:00",
    "title": "Cornerstone VC AGM 2026 Reception",
@@ -79,7 +73,13 @@
    "area": "network"
   },
   {
-   "date": "2026-12-04T21:00:00",
+   "date": "2026-12-04T11:00:00",
+   "title": "Coffee with Charles Knight (Al Duwaliya), to confirm",
+   "where": "London, W1 (tbc)",
+   "area": "network"
+  },
+  {
+   "date": "2026-12-04T22:30:00",
    "title": "Reservation at Shanghai Me London",
    "where": "Shanghai Me London",
    "area": "life"
