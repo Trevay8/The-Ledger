@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:15:00Z",
+ "generated": "2026-12-04T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -11,11 +11,20 @@
  ],
  "urgent": [
   {
+   "id": "u-pymetrics",
+   "title": "Blackstone: finish the pymetrics games by 6 Dec",
+   "detail": "You applied for the 2027 Real Estate Acquisitions Summer Analyst (London) on 3 Dec. The pymetrics link (25-30 min, one sitting, phone or computer, not tablet) must be done within 3 days or the application is incomplete.",
+   "area": "apps",
+   "due": "2026-12-06",
+   "priority": "high",
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883593922989196193"
+  },
+  {
    "id": "u-knight-coffee",
-   "title": "Confirm coffee with Charles Knight, Fri 4 Dec 11:00",
-   "detail": "Charles Knight (Senior Asset Manager, Al Duwaliya) offered Fri 4 Dec at 11:00. I see no confirmation reply from you in Gmail yet. Reply today to lock the time and place, and prep two questions on asset management.",
+   "title": "Coffee with Charles Knight today, 11:00",
+   "detail": "Charles Knight (Senior Asset Manager, Al Duwaliya, 109 Baker Street) offered 11:00 today. I see no confirmation reply from you in Gmail, so check the place and time before you head out.",
    "area": "network",
-   "due": "2026-12-03",
+   "due": "2026-12-04",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#search/from%3AC.Knight%40alduwaliya.com"
   },
@@ -24,26 +33,17 @@
    "title": "Tristan Capital: submit the 2027 Analyst application",
    "detail": "Lili Quinson replied on 1 Dec with no extra process details and said she'd checked with HR. I still can't see a submission confirmation in Gmail, so confirm it is in.",
    "area": "apps",
-   "due": "2026-12-04",
+   "due": "2026-12-05",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
-  },
-  {
-   "id": "u-eqt-next",
-   "title": "EQT is a no: line up your next applications",
-   "detail": "SEO London confirmed on 23 Nov that EQT did not progress your application, so the 26 Nov Superday is off. Jay Odedra is out of office, so wait for his reply before asking for feedback. Use the freed days on the HDWE reply and fresh REPE applications. Check the SEO tracker for other open RE roles.",
-   "area": "apps",
-   "due": "2026-12-07",
-   "priority": "high",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882662330049587351"
   },
   {
    "id": "u-parttime",
    "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
    "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
    "area": "apps",
-   "due": "2026-12-05",
-   "priority": "medium",
+   "due": "2026-12-08",
+   "priority": "low",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
   },
   {
@@ -51,7 +51,7 @@
    "title": "Moelis: verify your email to continue your application",
    "detail": "The verification email from your Moelis careers account (16 Nov) is still waiting. Verify it, then check the role and the closing date before you start the form.",
    "area": "apps",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882054965842585809"
   },
@@ -60,7 +60,7 @@
    "title": "Line up a speaker or sponsor for your first club event",
    "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
    "area": "club",
-   "due": "2026-12-07",
+   "due": "2026-12-09",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   }
