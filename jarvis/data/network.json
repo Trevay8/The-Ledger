@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:15:00Z",
+ "generated": "2026-12-05T06:15:00Z",
  "source": "Notion: REPE Network Tracker / Target List, plus live Gmail threads",
  "notion": "https://app.notion.com/p/362d6d959544819daeaad7f3f094b213",
  "people": [
@@ -23,9 +23,9 @@
    "status": "Connected",
    "priority": "High",
    "sent": null,
-   "followup": "2026-11-18",
+   "followup": "2027-02-19",
    "alum": false,
-   "note": "Catch-up held 17 Nov, you thanked him 18 Nov and he replied: 'let's speak later in Q1'. Reconnect in Q1 2027. Not in Notion yet."
+   "note": "Catch-up held 17 Nov. Next catch-up 19 Feb 2027. 3 Dec: you shared the CBRE extension and asked about BREP Acquisitions. 4 Dec: he introduced Samy Radwan (ex-BREP Acquisitions)."
   },
   {
    "name": "Clementine Venn",
@@ -1097,6 +1097,30 @@
    "followup": "2026-12-04",
    "alum": false,
    "note": "Offered coffee Fri 4 Dec 11:00 on 1 Dec. Confirm time and place."
+  },
+  {
+   "name": "Olivia Hewitt",
+   "firm": "Blackstone",
+   "role": "VP, Operating Team, Talent & Career Pathways",
+   "seniority": "VP",
+   "status": "Replied",
+   "priority": "Medium",
+   "sent": "2026-12-03",
+   "followup": "2027-01-15",
+   "alum": false,
+   "note": "4 Dec: replied, no Acquisitions contact in mind, said to stay close to Damon."
+  },
+  {
+   "name": "Samy Radwan",
+   "firm": "Blackstone",
+   "role": "Real Estate (ex-BREP Acquisitions colleague of Damon)",
+   "seniority": "Unknown",
+   "status": "Introduced",
+   "priority": "High",
+   "sent": "2026-12-04",
+   "followup": "2026-12-07",
+   "alum": false,
+   "note": "Damon cc'd him on 4 Dec to introduce you. Reply-all with thanks and ask for a short call."
   }
  ]
 }
