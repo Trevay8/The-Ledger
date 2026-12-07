@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:15:00Z",
+ "generated": "2026-12-07T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -12,28 +12,37 @@
  "urgent": [
   {
    "id": "u-pymetrics",
-   "title": "Blackstone: finish the pymetrics games today",
-   "detail": "Deadline is today (3 days from your 3 Dec application). 25-30 min, one sitting, phone or computer, not tablet. The application is incomplete until you do. Gmail shows no completion confirmation yet.",
+   "title": "Blackstone: confirm the pymetrics games are done",
+   "detail": "The 3-day window ended 6 Dec. Gmail shows no completion email, only the two invites. If you did not finish, check the link or email support@pymetrics.com today, since the application is incomplete without it.",
    "area": "apps",
-   "due": "2026-12-06",
+   "due": "2026-12-07",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883593922989196193"
   },
   {
    "id": "u-samy",
    "title": "Reply to Damon and Samy Radwan at Blackstone",
-   "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, an ex-colleague from BREP Acquisitions, to introduce you. Reply-all with thanks and propose a 20-minute call before the Acquisitions stream closes. Olivia Hewitt said to stay close to Damon.",
+   "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, ex-BREP Acquisitions, to introduce you. I see no reply from you in Gmail yet. Reply-all with thanks and propose a 20-minute call. Olivia Hewitt said to stay close to Damon.",
    "area": "network",
-   "due": "2026-12-07",
+   "due": "2026-12-08",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
+  },
+  {
+   "id": "u-fees",
+   "title": "Check the City St George's fees notice",
+   "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
+   "area": "msc",
+   "due": "2026-12-08",
+   "priority": "medium",
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
   },
   {
    "id": "u-tristan-apply",
    "title": "Tristan Capital: submit the 2027 Analyst application",
    "detail": "Lili Quinson replied on 1 Dec with no extra process details and said she'd checked with HR. I still can't see a submission confirmation in Gmail, so confirm it is in.",
    "area": "apps",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   },
@@ -42,25 +51,16 @@
    "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
    "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
    "area": "apps",
-   "due": "2026-12-10",
+   "due": "2026-12-11",
    "priority": "low",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
-  },
-  {
-   "id": "u-moelis",
-   "title": "Moelis: verify your email to continue your application",
-   "detail": "The verification email from your Moelis careers account (16 Nov) is still waiting. Verify it, then check the role and the closing date before you start the form.",
-   "area": "apps",
-   "due": "2026-12-11",
-   "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882054965842585809"
   },
   {
    "id": "u-club-speaker",
    "title": "Line up a speaker or sponsor for your first club event",
    "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
    "area": "club",
-   "due": "2026-12-11",
+   "due": "2026-12-12",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   }
