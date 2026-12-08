@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:15:00Z",
+ "generated": "2026-12-08T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -11,20 +11,20 @@
  ],
  "urgent": [
   {
-   "id": "u-pymetrics",
-   "title": "Blackstone: confirm the pymetrics games are done",
-   "detail": "The 3-day window ended 6 Dec. Gmail shows no completion email, only the two invites. If you did not finish, check the link or email support@pymetrics.com today, since the application is incomplete without it.",
-   "area": "apps",
-   "due": "2026-12-07",
+   "id": "u-rea-cbre",
+   "title": "REA London trip: confirm the CBRE address to Brayden",
+   "detail": "Brayden Lynes (REA) emailed on 7 Dec the attendee list for the CBRE visit this Thursday (10 Dec, 20 attending including you) and asked you to confirm the CBRE address. Reply today so he can finalise the group details.",
+   "area": "network",
+   "due": "2026-12-08",
    "priority": "high",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883593922989196193"
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883918155050038228"
   },
   {
    "id": "u-samy",
    "title": "Reply to Damon and Samy Radwan at Blackstone",
    "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, ex-BREP Acquisitions, to introduce you. I see no reply from you in Gmail yet. Reply-all with thanks and propose a 20-minute call. Olivia Hewitt said to stay close to Damon.",
    "area": "network",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
   },
@@ -33,25 +33,25 @@
    "title": "Check the City St George's fees notice",
    "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
    "area": "msc",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
   },
   {
    "id": "u-tristan-apply",
-   "title": "Tristan Capital: submit the 2027 Analyst application",
-   "detail": "Lili Quinson replied on 1 Dec with no extra process details and said she'd checked with HR. I still can't see a submission confirmation in Gmail, so confirm it is in.",
+   "title": "Tristan Capital: apply via the official 2027 Analyst link",
+   "detail": "Dartmouth (Tristan's recruiter) emailed on 7 Dec that applications are officially live, with a second link because some had issues with the first. Gmail shows no submission confirmation from you. Apply now and attach your latest CV.",
    "area": "apps",
-   "due": "2026-12-09",
+   "due": "2026-12-10",
    "priority": "high",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
+   "link": "https://apptrkr.io/tristan-capital-partners/tristan-capital-partners-campaign-2027"
   },
   {
    "id": "u-parttime",
    "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
    "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
    "area": "apps",
-   "due": "2026-12-11",
+   "due": "2026-12-12",
    "priority": "low",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
   },
@@ -60,7 +60,7 @@
    "title": "Line up a speaker or sponsor for your first club event",
    "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
    "area": "club",
-   "due": "2026-12-12",
+   "due": "2026-12-14",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   }
@@ -77,6 +77,13 @@
    "end": "2026-12-10",
    "title": "REA London Mini City Trip (accepted)",
    "where": "London. Details on app.rea.network",
+   "area": "network",
+   "allDay": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "REA London trip: visit to CBRE (20 attending, time tbc)",
+   "where": "CBRE, London",
    "area": "network",
    "allDay": true
   }
