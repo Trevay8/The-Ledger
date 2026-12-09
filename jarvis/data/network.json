@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:15:00Z",
+ "generated": "2026-12-09T06:15:00Z",
  "source": "Notion: REPE Network Tracker / Target List, plus live Gmail threads",
  "notion": "https://app.notion.com/p/362d6d959544819daeaad7f3f094b213",
  "people": [
@@ -688,7 +688,8 @@
    "priority": "Medium",
    "sent": "2026-08-12",
    "followup": "2026-09-07",
-   "alum": true
+   "alum": true,
+   "note": "8 Dec: replied that he resigned from Tristan in October and recommended staying close to Mikhail Adedeji."
   },
   {
    "name": "Camille Peck",
@@ -1121,6 +1122,18 @@
    "followup": "2026-12-07",
    "alum": false,
    "note": "Damon cc'd him on 4 Dec to introduce you. Reply-all with thanks and ask for a short call."
+  },
+  {
+   "name": "Mikhail Adedeji",
+   "firm": "Tristan Capital Partners",
+   "role": "Investments",
+   "seniority": "Unknown",
+   "status": "Connected",
+   "priority": "High",
+   "sent": "2026-11-26",
+   "followup": "2026-12-12",
+   "alum": false,
+   "note": "Kristian Smyth recommended staying close to him for the Analyst Programme. Application submitted 8 Dec."
   }
  ]
 }

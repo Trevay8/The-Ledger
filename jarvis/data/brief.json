@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:15:00Z",
+ "generated": "2026-12-09T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -13,9 +13,9 @@
   {
    "id": "u-rea-cbre",
    "title": "REA London trip: confirm the CBRE address to Brayden",
-   "detail": "Brayden Lynes (REA) emailed on 7 Dec the attendee list for the CBRE visit this Thursday (10 Dec, 20 attending including you) and asked you to confirm the CBRE address. Reply today so he can finalise the group details.",
+   "detail": "REA London trip: the CBRE visit is tomorrow (Thu 10 Dec, 20 attending). Brayden Lynes asked you on 7 Dec to confirm the CBRE address. I see no reply from you in Gmail, so send it today.",
    "area": "network",
-   "due": "2026-12-08",
+   "due": "2026-12-09",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883918155050038228"
   },
@@ -24,7 +24,7 @@
    "title": "Reply to Damon and Samy Radwan at Blackstone",
    "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, ex-BREP Acquisitions, to introduce you. I see no reply from you in Gmail yet. Reply-all with thanks and propose a 20-minute call. Olivia Hewitt said to stay close to Damon.",
    "area": "network",
-   "due": "2026-12-09",
+   "due": "2026-12-10",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
   },
@@ -33,18 +33,9 @@
    "title": "Check the City St George's fees notice",
    "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
    "area": "msc",
-   "due": "2026-12-09",
+   "due": "2026-12-10",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
-  },
-  {
-   "id": "u-tristan-apply",
-   "title": "Tristan Capital: apply via the official 2027 Analyst link",
-   "detail": "Dartmouth (Tristan's recruiter) emailed on 7 Dec that applications are officially live, with a second link because some had issues with the first. Gmail shows no submission confirmation from you. Apply now and attach your latest CV.",
-   "area": "apps",
-   "due": "2026-12-10",
-   "priority": "high",
-   "link": "https://apptrkr.io/tristan-capital-partners/tristan-capital-partners-campaign-2027"
   },
   {
    "id": "u-parttime",
@@ -63,15 +54,18 @@
    "due": "2026-12-14",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
+  },
+  {
+   "id": "u-mikhail",
+   "title": "Tristan application is in: message Mikhail Adedeji",
+   "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail for guidance. Tell him you've applied and ask what the process looks like.",
+   "area": "network",
+   "due": "2026-12-12",
+   "priority": "medium",
+   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-08T19:00:00",
-   "title": "Danielle's 50th Birthday",
-   "where": "2210 by NattyCanCook",
-   "area": "life"
-  },
   {
    "date": "2026-12-09",
    "end": "2026-12-10",
