@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:15:00Z",
+ "generated": "2026-12-10T06:15:00Z",
  "sources": [
   "Gmail",
   "Google Calendar",
@@ -12,10 +12,10 @@
  "urgent": [
   {
    "id": "u-rea-cbre",
-   "title": "REA London trip: confirm the CBRE address to Brayden",
-   "detail": "REA London trip: the CBRE visit is tomorrow (Thu 10 Dec, 20 attending). Brayden Lynes asked you on 7 Dec to confirm the CBRE address. I see no reply from you in Gmail, so send it today.",
+   "title": "REA London visit to CBRE is today",
+   "detail": "The REA group (20 attending) visits CBRE today. Brayden Lynes asked on 7 Dec for the CBRE address and I see no reply from you in Gmail, so confirm the address and meeting point right away if you have not.",
    "area": "network",
-   "due": "2026-12-09",
+   "due": "2026-12-10",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883918155050038228"
   },
@@ -24,7 +24,7 @@
    "title": "Reply to Damon and Samy Radwan at Blackstone",
    "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, ex-BREP Acquisitions, to introduce you. I see no reply from you in Gmail yet. Reply-all with thanks and propose a 20-minute call. Olivia Hewitt said to stay close to Damon.",
    "area": "network",
-   "due": "2026-12-10",
+   "due": "2026-12-11",
    "priority": "high",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
   },
@@ -33,7 +33,7 @@
    "title": "Check the City St George's fees notice",
    "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
    "area": "msc",
-   "due": "2026-12-10",
+   "due": "2026-12-11",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
   },
@@ -42,7 +42,7 @@
    "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
    "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
    "area": "apps",
-   "due": "2026-12-12",
+   "due": "2026-12-14",
    "priority": "low",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
   },
@@ -51,7 +51,7 @@
    "title": "Line up a speaker or sponsor for your first club event",
    "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
    "area": "club",
-   "due": "2026-12-14",
+   "due": "2026-12-15",
    "priority": "medium",
    "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
   },
@@ -66,14 +66,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-09",
-   "end": "2026-12-10",
-   "title": "REA London Mini City Trip (accepted)",
-   "where": "London. Details on app.rea.network",
-   "area": "network",
-   "allDay": true
-  },
   {
    "date": "2026-12-10",
    "title": "REA London trip: visit to CBRE (20 attending, time tbc)",
