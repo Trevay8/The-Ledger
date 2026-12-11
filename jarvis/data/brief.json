@@ -1,77 +1,75 @@
 {
- "generated": "2026-12-10T06:15:00Z",
- "sources": [
-  "Gmail",
-  "Google Calendar",
-  "Notion (REPE Network Tracker)",
-  "Google Drive"
- ],
- "pending_sources": [
-  "Outlook (Bayes inbox) - not connected yet"
- ],
- "urgent": [
-  {
-   "id": "u-rea-cbre",
-   "title": "REA London visit to CBRE is today",
-   "detail": "The REA group (20 attending) visits CBRE today. Brayden Lynes asked on 7 Dec for the CBRE address and I see no reply from you in Gmail, so confirm the address and meeting point right away if you have not.",
-   "area": "network",
-   "due": "2026-12-10",
-   "priority": "high",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883918155050038228"
-  },
-  {
-   "id": "u-samy",
-   "title": "Reply to Damon and Samy Radwan at Blackstone",
-   "detail": "On 4 Dec Damon Wilson cc'd Samy Radwan, ex-BREP Acquisitions, to introduce you. I see no reply from you in Gmail yet. Reply-all with thanks and propose a 20-minute call. Olivia Hewitt said to stay close to Damon.",
-   "area": "network",
-   "due": "2026-12-11",
-   "priority": "high",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
-  },
-  {
-   "id": "u-fees",
-   "title": "Check the City St George's fees notice",
-   "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
-   "area": "msc",
-   "due": "2026-12-11",
-   "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
-  },
-  {
-   "id": "u-parttime",
-   "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
-   "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
-   "area": "apps",
-   "due": "2026-12-14",
-   "priority": "low",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
-  },
-  {
-   "id": "u-club-speaker",
-   "title": "Line up a speaker or sponsor for your first club event",
-   "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
-   "area": "club",
-   "due": "2026-12-15",
-   "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
-  },
-  {
-   "id": "u-mikhail",
-   "title": "Tristan application is in: message Mikhail Adedeji",
-   "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail for guidance. Tell him you've applied and ask what the process looks like.",
-   "area": "network",
-   "due": "2026-12-12",
-   "priority": "medium",
-   "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
-  }
- ],
- "events": [
-  {
-   "date": "2026-12-10",
-   "title": "REA London trip: visit to CBRE (20 attending, time tbc)",
-   "where": "CBRE, London",
-   "area": "network",
-   "allDay": true
-  }
- ]
+  "generated": "2026-12-11T06:15:00Z",
+  "sources": [
+    "Gmail",
+    "Google Calendar",
+    "Notion (REPE Network Tracker)",
+    "Google Drive"
+  ],
+  "pending_sources": [
+    "Outlook (Bayes inbox) - not connected yet"
+  ],
+  "urgent": [
+    {
+      "id": "u-samy",
+      "title": "Book your call with Samy Radwan (Blackstone) by Mon",
+      "detail": "Samy offered a call (he's travelling until Jan). His assistant Maryam Syed sent slots: 14 Dec 8:30-9:30 or 14:15-15:00; 15 Dec 9-11, 12:30-14:00 or 15-16:00; 16 Dec 9-13 or 15-17 (UK). Reply to her today with one slot, and thank Samy. You're at CBRE during the day, so the 8:30 or 15 Dec lunch slot is likely easiest.",
+      "area": "network",
+      "due": "2026-12-12",
+      "priority": "high",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
+    },
+    {
+      "id": "u-fees",
+      "title": "Check the City St George's fees notice",
+      "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
+      "area": "msc",
+      "due": "2026-12-12",
+      "priority": "medium",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
+    },
+    {
+      "id": "u-parttime",
+      "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
+      "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
+      "area": "apps",
+      "due": "2026-12-14",
+      "priority": "low",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
+    },
+    {
+      "id": "u-club-speaker",
+      "title": "Line up a speaker or sponsor for your first club event",
+      "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni.",
+      "area": "club",
+      "due": "2026-12-15",
+      "priority": "medium",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
+    },
+    {
+      "id": "u-mikhail",
+      "title": "Tristan application is in: message Mikhail Adedeji",
+      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail for guidance. Tell him you've applied and ask what the process looks like.",
+      "area": "network",
+      "due": "2026-12-12",
+      "priority": "medium",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "title": "Samy Radwan call slots offered (pick one, reply to Maryam)",
+      "where": "Phone/video",
+      "area": "network",
+      "allDay": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Haircut, TT Fades, 16:00",
+      "where": "Bromley",
+      "area": "life",
+      "allDay": false
+    }
+  ]
 }
