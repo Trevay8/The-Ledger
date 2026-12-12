@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:15:00Z",
+  "generated": "2026-12-12T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -12,10 +12,10 @@
   "urgent": [
     {
       "id": "u-samy",
-      "title": "Book your call with Samy Radwan (Blackstone) by Mon",
-      "detail": "Samy offered a call (he's travelling until Jan). His assistant Maryam Syed sent slots: 14 Dec 8:30-9:30 or 14:15-15:00; 15 Dec 9-11, 12:30-14:00 or 15-16:00; 16 Dec 9-13 or 15-17 (UK). Reply to her today with one slot, and thank Samy. You're at CBRE during the day, so the 8:30 or 15 Dec lunch slot is likely easiest.",
+      "title": "Samy Radwan call: confirm Mon 14 Dec 14:15",
+      "detail": "You asked Maryam Syed on 11 Dec for 14:15-15:00 on 14 Dec. No confirmation yet. If it isn't confirmed by Monday morning, nudge her and prepare 3 questions on how Samy approached the Acquisitions seat. Ask about the BREP Summer Analyst process too.",
       "area": "network",
-      "due": "2026-12-12",
+      "due": "2026-12-14",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
     },
@@ -24,7 +24,7 @@
       "title": "Check the City St George's fees notice",
       "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
       "area": "msc",
-      "due": "2026-12-12",
+      "due": "2026-12-14",
       "priority": "medium",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
     },
@@ -51,24 +51,24 @@
       "title": "Tristan application is in: message Mikhail Adedeji",
       "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail for guidance. Tell him you've applied and ask what the process looks like.",
       "area": "network",
-      "due": "2026-12-12",
+      "due": "2026-12-14",
       "priority": "medium",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     }
   ],
   "events": [
     {
-      "date": "2026-12-14",
-      "title": "Samy Radwan call slots offered (pick one, reply to Maryam)",
-      "where": "Phone/video",
-      "area": "network",
-      "allDay": true
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Haircut, TT Fades, 16:00",
+      "date": "2026-12-12",
+      "title": "Haircut, TT Fades, 08:00",
       "where": "Bromley",
       "area": "life",
+      "allDay": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Samy Radwan call 14:15-15:00 (awaiting confirmation)",
+      "where": "Call",
+      "area": "network",
       "allDay": false
     }
   ]
