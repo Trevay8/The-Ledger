@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T06:15:00Z",
+  "generated": "2026-12-13T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -12,8 +12,8 @@
   "urgent": [
     {
       "id": "u-samy",
-      "title": "Samy Radwan call: confirm Mon 14 Dec 14:15",
-      "detail": "You asked Maryam Syed on 11 Dec for 14:15-15:00 on 14 Dec. No confirmation yet. If it isn't confirmed by Monday morning, nudge her and prepare 3 questions on how Samy approached the Acquisitions seat. Ask about the BREP Summer Analyst process too.",
+      "title": "Samy Radwan call is tomorrow 14:15, still unconfirmed",
+      "detail": "You asked Maryam Syed on 11 Dec for Mon 14 Dec 14:15-15:00. No reply in Gmail yet. Chase her first thing Monday, or take the 15 Dec 12:30-14:00 slot as a fallback. Prep 3 questions on how Samy approached the Acquisitions seat and the BREP Summer Analyst process.",
       "area": "network",
       "due": "2026-12-14",
       "priority": "high",
@@ -49,7 +49,7 @@
     {
       "id": "u-mikhail",
       "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail for guidance. Tell him you've applied and ask what the process looks like.",
+      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail. Tell him you've applied and ask what the process looks like. Do it before the Monday work rush.",
       "area": "network",
       "due": "2026-12-14",
       "priority": "medium",
@@ -57,13 +57,6 @@
     }
   ],
   "events": [
-    {
-      "date": "2026-12-12",
-      "title": "Haircut, TT Fades, 08:00",
-      "where": "Bromley",
-      "area": "life",
-      "allDay": false
-    },
     {
       "date": "2026-12-14",
       "title": "Samy Radwan call 14:15-15:00 (awaiting confirmation)",
