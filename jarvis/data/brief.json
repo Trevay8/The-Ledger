@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T06:15:00Z",
+  "generated": "2026-12-14T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -12,30 +12,39 @@
   "urgent": [
     {
       "id": "u-samy",
-      "title": "Samy Radwan call is tomorrow 14:15, still unconfirmed",
-      "detail": "You asked Maryam Syed on 11 Dec for Mon 14 Dec 14:15-15:00. No reply in Gmail yet. Chase her first thing Monday, or take the 15 Dec 12:30-14:00 slot as a fallback. Prep 3 questions on how Samy approached the Acquisitions seat and the BREP Summer Analyst process.",
+      "title": "Samy Radwan call today 14:15, still unconfirmed",
+      "detail": "You asked Maryam Syed for 14:15-15:00 today. No reply in Gmail. Chase her this morning, or take 15 Dec 12:30-14:00 as the fallback. Prep 3 questions on how Samy approached the Acquisitions seat and the BREP Summer Analyst process.",
       "area": "network",
       "due": "2026-12-14",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
     },
     {
-      "id": "u-fees",
-      "title": "Check the City St George's fees notice",
-      "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
-      "area": "msc",
+      "id": "u-mikhail",
+      "title": "Tristan application is in: message Mikhail Adedeji",
+      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail. Tell him you've applied and ask what the process looks like. Do it before the Monday work rush.",
+      "area": "network",
       "due": "2026-12-14",
-      "priority": "medium",
-      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
+      "priority": "high",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     },
     {
       "id": "u-parttime",
       "title": "HDWE: reply, or drop it now you have the CBRE EMEA offer",
-      "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out.",
+      "detail": "Howard de Walden's letter on opportunities (19 Nov) is still unanswered. You told Lili on 1 Dec you were offered an intern role in CBRE IM's EMEA Investments team from January. Decide if a part-time role still fits, then reply to Florence Saxer or close it out. Due today.",
       "area": "apps",
       "due": "2026-12-14",
       "priority": "low",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1882285002902139431"
+    },
+    {
+      "id": "u-fees",
+      "title": "Check the City St George's fees notice",
+      "detail": "Accounts Receivable sent a 'Collections Notification' on 6 Dec with a PDF about your fees. I could not read the attachment. Open it today and reply with your student number if it is wrong, for example if it should reflect your scholarship.",
+      "area": "msc",
+      "due": "2026-12-15",
+      "priority": "medium",
+      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
     },
     {
       "id": "u-club-speaker",
@@ -45,15 +54,6 @@
       "due": "2026-12-15",
       "priority": "medium",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
-    },
-    {
-      "id": "u-mikhail",
-      "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth left Tristan in October and said to stay close to Mikhail. Tell him you've applied and ask what the process looks like. Do it before the Monday work rush.",
-      "area": "network",
-      "due": "2026-12-14",
-      "priority": "medium",
-      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     }
   ],
   "events": [
