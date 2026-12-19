@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:15:00Z",
+  "generated": "2026-12-19T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -13,18 +13,18 @@
     {
       "id": "u-mikhail",
       "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Your 2027 Analyst Programme application was confirmed on 8 Dec. Kristian Smyth said to stay close to Mikhail. Still no message to him in Gmail. It is now 10 days since the application, so send it today.",
+      "detail": "Overdue. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
       "area": "network",
-      "due": "2026-12-18",
+      "due": "2026-12-19",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     },
     {
       "id": "u-rent",
       "title": "Letting agent chased an overdue rent payment",
-      "detail": "The agent's arrears notice (14 Dec) says interest applies from day 14, which is 20 Dec. Confirm today with the household that the 6 Dec rent has been paid, then reply to the agent.",
+      "detail": "Letting agent arrears notice of 14 Dec: interest applies from tomorrow (20 Dec). Confirm with the household that the 6 Dec rent is paid today.",
       "area": "life",
-      "due": "2026-12-18",
+      "due": "2026-12-19",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884565146363867938"
     },
