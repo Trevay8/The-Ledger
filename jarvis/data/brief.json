@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T06:15:00Z",
+  "generated": "2026-12-21T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -13,25 +13,25 @@
     {
       "id": "u-mikhail",
       "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Overdue by over a week. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
+      "detail": "Overdue by 9 days. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
       "area": "network",
-      "due": "2026-12-20",
+      "due": "2026-12-21",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     },
     {
       "id": "u-rent",
       "title": "Letting agent chased an overdue rent payment",
-      "detail": "Letting agent arrears notice of 14 Dec: interest applies from today (20 Dec). Confirm with the household that the 6 Dec rent is paid.",
+      "detail": "Letting agent arrears notice of 14 Dec: interest has applied since 20 Dec. Confirm with the household that the 6 Dec rent is paid.",
       "area": "life",
-      "due": "2026-12-20",
+      "due": "2026-12-21",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884565146363867938"
     },
     {
       "id": "u-club-speaker",
       "title": "Line up a speaker or sponsor for your first club event",
-      "detail": "Tristan Capital replied on 18 Nov: no insight programme this year and they can't support a club event. Zorin Finance (George Cresswell and Anthony Raud) haven't replied since your 28 Oct emails. Send a short nudge to Zorin and pick two other firms from your network tracker that have Bayes alumni. You're away this week, so send two short emails before the break.",
+      "detail": "Due today. Send speaker and sponsor outreach before the break. Zorin Finance has not replied. Tristan declined.",
       "area": "club",
       "due": "2026-12-21",
       "priority": "medium",
@@ -40,7 +40,7 @@
     {
       "id": "u-fees",
       "title": "Fees notice: chase the Income Team",
-      "detail": "You emailed the Income Team on 16 Dec asking to connect virtually about the outstanding balance and got an auto-reply (high volume, allow several days). Follow up in 2-3 working days if no reply, and keep your student number and scholarship letter to hand.",
+      "detail": "Due today. You emailed the Income Team on 16 Dec and got an auto-reply only. Chase them now.",
       "area": "msc",
       "due": "2026-12-21",
       "priority": "medium",
@@ -49,7 +49,7 @@
     {
       "id": "u-samy-wait",
       "title": "Samy Radwan call: waiting on Maryam",
-      "detail": "You sent your January availability on 16 Dec and Maryam is checking with Samy. If she hasn't replied by Mon 21 Dec, nudge her once.",
+      "detail": "Due today. No reply from Maryam Syed on Samy Radwan January availability since 16 Dec. Send one nudge.",
       "area": "network",
       "due": "2026-12-21",
       "priority": "low",
