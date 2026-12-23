@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:15:00Z",
+  "generated": "2026-12-23T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -11,20 +11,11 @@
   ],
   "urgent": [
     {
-      "id": "u-lasalle",
-      "title": "Book the LaSalle phone screen",
-      "detail": "Dartmouth invited you on 21 Dec to a c.15 min phone screen for the Debt Investments internship. Use the updated Calendly link from the 21 Dec evening email and book the soonest slot. Prep motivation for LaSalle.",
-      "area": "apps",
-      "due": "2026-12-22",
-      "priority": "high",
-      "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1885212878001037216"
-    },
-    {
       "id": "u-mikhail",
       "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Overdue by 10 days. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
+      "detail": "Overdue by 11 days. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
       "area": "network",
-      "due": "2026-12-22",
+      "due": "2026-12-23",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     },
@@ -33,7 +24,7 @@
       "title": "Letting agent chased an overdue rent payment",
       "detail": "Letting agent arrears notice of 14 Dec: interest has applied since 20 Dec. Confirm with the household that the 6 Dec rent is paid.",
       "area": "life",
-      "due": "2026-12-22",
+      "due": "2026-12-23",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884565146363867938"
     },
@@ -49,7 +40,7 @@
     {
       "id": "u-fees",
       "title": "Fees notice: chase the Income Team",
-      "detail": "You emailed the Income Team on 16 Dec and got an auto-reply only. Chase them now.",
+      "detail": "You emailed the Income Team on 16 Dec and got an auto-reply only. Chase them today.",
       "area": "msc",
       "due": "2026-12-23",
       "priority": "medium",
@@ -65,5 +56,15 @@
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "LaSalle phone screen (Debt Investments)",
+      "date": "2027-01-06",
+      "start": "12:30",
+      "end": "12:45",
+      "location": "Phone call",
+      "area": "apps",
+      "note": "Dartmouth Partners, Jamie Love. Prep motivation for LaSalle."
+    }
+  ]
 }
