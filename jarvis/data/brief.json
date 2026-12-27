@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T06:15:00Z",
+  "generated": "2026-12-27T06:15:00Z",
   "sources": [
     "Gmail",
     "Google Calendar",
@@ -13,9 +13,9 @@
     {
       "id": "u-mikhail",
       "title": "Tristan application is in: message Mikhail Adedeji",
-      "detail": "Overdue by 14 days. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
+      "detail": "Overdue by 15 days. Message Mikhail Adedeji (Tristan) about your 8 Dec application. Still no message to him in Gmail.",
       "area": "network",
-      "due": "2026-12-27",
+      "due": "2026-12-28",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884030033631480484"
     },
@@ -24,7 +24,7 @@
       "title": "Letting agent chased an overdue rent payment",
       "detail": "Letting agent arrears notice of 14 Dec: interest has applied since 20 Dec. Confirm with the household that the 6 Dec rent is paid.",
       "area": "life",
-      "due": "2026-12-27",
+      "due": "2026-12-28",
       "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1884565146363867938"
     },
@@ -33,17 +33,17 @@
       "title": "Line up a speaker or sponsor for your first club event",
       "detail": "Overdue. Send speaker and sponsor outreach before the break. Zorin Finance has not replied. Tristan declined.",
       "area": "club",
-      "due": "2026-12-27",
+      "due": "2026-12-28",
       "priority": "medium",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1877210089587758716"
     },
     {
       "id": "u-fees",
-      "title": "Fees notice: chase the Income Team",
-      "detail": "You emailed the Income Team on 16 Dec and got an auto-reply only. Chase them today.",
+      "title": "Open the new fees email from the Income Team",
+      "detail": "The Income Team sent a new fees email with a PDF at 01:51 today. Open it and reply with your student number if needed.",
       "area": "msc",
       "due": "2026-12-27",
-      "priority": "medium",
+      "priority": "high",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883850176666141368"
     },
     {
@@ -51,7 +51,7 @@
       "title": "Samy Radwan call: waiting on Maryam",
       "detail": "No reply from Maryam Syed on Samy Radwan January availability since 16 Dec. Send one nudge.",
       "area": "network",
-      "due": "2026-12-27",
+      "due": "2026-12-28",
       "priority": "low",
       "link": "https://mail.google.com/mail/?authuser=trevayanderson2005@gmail.com#all/thread-f:1883594039309870524"
     }
